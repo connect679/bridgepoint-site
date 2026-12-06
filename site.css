@@ -445,3 +445,22 @@ main > nav.beige, .country .country-nav { z-index: 100; position: relative; }
 
 /* Photos that move: a short silent looping clip in place of a still */
 .photo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 2px; background: #12342a; }
+
+/* Main menu: the Menu button and drop-down on every screen size */
+.site-head .menu { display: block; position: relative; }
+.site-head .menu > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px;
+  border: 1.5px solid var(--cream); border-radius: 4px; cursor: pointer; list-style: none; font-weight: 700; font-size: 15px; color: var(--cream); }
+.site-head .menu > summary::-webkit-details-marker { display: none; }
+.site-head .menu > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform .25s; }
+.site-head .menu[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.site-head .menu:not([open]) .nav { display: none; }
+.site-head .menu[open] .nav { position: absolute; top: calc(100% + 20px); right: 0; left: auto; width: 300px; background: var(--forest-2);
+  z-index: 40; padding: 8px 22px 16px; box-shadow: 0 18px 40px rgba(0,0,0,.35); border-radius: 0 0 12px 12px; }
+.site-head .menu[open] .nav ul { flex-direction: column; gap: 0; }
+.site-head .menu[open] .nav a { display: block; padding: 12px 0; font-size: 17px; width: 100%; border-bottom: 1px solid rgba(247,243,234,.12); }
+.site-head .menu[open] .nav li:last-child a { border-bottom: 0; }
+@media (max-width: 760px) {
+  .site-head .menu { position: static; }
+  .site-head .menu[open] .nav { left: 0; right: 0; width: auto; top: 84px; border-radius: 0; padding: 8px var(--gutter) 20px; }
+}

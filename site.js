@@ -46,3 +46,12 @@
     banner.querySelector('[data-decline]').addEventListener('click', () => { save('no'); banner.hidden = true; });
   }
 }
+
+/* Close the drop-down menu when someone clicks elsewhere or presses Escape */
+{
+  const menu = document.querySelector('.site-head details.menu');
+  if (menu) {
+    document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+  }
+}
