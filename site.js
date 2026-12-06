@@ -46,3 +46,15 @@
     banner.querySelector('[data-decline]').addEventListener('click', () => { save('no'); banner.hidden = true; });
   }
 }
+
+/* Main menu: on wide screens the links sit in a row across the header, so keep the menu open there;
+   on narrow screens it collapses behind the Menu button. */
+{
+  const menu = document.querySelector('.site-head details.menu');
+  if (menu) {
+    const wide = window.matchMedia('(min-width: 1061px)');
+    const sync = () => { menu.open = wide.matches; };
+    sync();
+    if (wide.addEventListener) wide.addEventListener('change', sync); else if (wide.addListener) wide.addListener(sync);
+  }
+}
