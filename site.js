@@ -3,7 +3,7 @@
    2. Cookie consent: Google Analytics 4 loads only after a visitor accepts, as the Privacy Policy says.
       Put your GA4 Measurement ID below (Google Analytics > Admin > Data streams). Until then nothing loads. */
 {
-  const GA_ID = 'G-XXXXXXXXXX';
+  const GA_ID = 'G-24HLKFSDL6';
 
   // 1. Old Canva page addresses
   const legacy = {
