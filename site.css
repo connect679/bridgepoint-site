@@ -438,3 +438,7 @@ main > nav.beige, .country .country-nav { z-index: 100; position: relative; }
 .flipbook { position: relative; overflow: hidden; }
 .flipbook .flip-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1s ease; pointer-events: none; }
 .flipbook.is-live .flip-canvas { opacity: 1; }
+
+/* Main menu: a full row of links on wide screens, the Menu button on narrow ones (no script needed) */
+@media (min-width: 1061px) { .site-head .menu { display: none; } }
+@media (max-width: 1060px) { .site-head .nav-wide { display: none; } }
