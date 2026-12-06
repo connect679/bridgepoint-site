@@ -1,0 +1,25 @@
+/* Conversations That Cross Borders — podcast branding (kept separate from BridgePoint's look) */
+body.podcast { --pc-dark: #38271f; --pc-clay: #ad7955; --pc-cream: #f5eadf; --pc-gold: #d9b57c; --pc-text: #514139; background: var(--pc-cream); color: var(--pc-text); font-family: "DM Sans", Arial, sans-serif; }
+body.podcast h1, body.podcast h2, body.podcast h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; color: var(--pc-dark); }
+body.podcast h1 { font-size: clamp(44px, 6vw, 76px); line-height: 1.02; }
+body.podcast .site-head, body.podcast .site-foot { background: var(--pc-dark); }
+body.podcast .menu[open] .nav { background: #2a1d17; }
+body.podcast .nav a[aria-current="page"], body.podcast .nav a:hover { color: var(--pc-gold); }
+body.podcast .eyebrow { color: var(--pc-clay); }
+body.podcast .pc-hero { background: var(--pc-clay); color: var(--pc-cream); }
+body.podcast .pc-hero h1, body.podcast .pc-hero .eyebrow { color: var(--pc-cream); }
+body.podcast .pc-hero .sub { font-weight: 700; font-size: clamp(20px, 2vw, 23px); line-height: 1.35; }
+body.podcast .pc-card { background: var(--pc-clay); color: var(--pc-cream); padding: clamp(26px, 3vw, 40px); }
+body.podcast .pc-card.darkest { background: var(--pc-dark); }
+body.podcast .pc-card h3 { color: var(--pc-cream); font-size: clamp(26px, 2.6vw, 32px); }
+body.podcast .pc-card .eyebrow { color: var(--pc-cream); }
+body.podcast .pc-card.darkest .eyebrow { color: var(--pc-gold); }
+body.podcast .btn { background: var(--pc-dark); }
+body.podcast .btn:hover { background: #24180f; }
+body.podcast .pc-card .btn, body.podcast .pc-hero .btn { background: var(--pc-clay); }
+body.podcast .pc-card.darkest .btn { background: var(--pc-clay); }
+body.podcast .pc-card .btn:hover { background: #8f6142; }
+body.podcast hr { border: 0; border-top: 8px solid #a99989; margin: 0; }
+body.podcast .textlink { color: var(--pc-clay); }
+body.podcast .places .pc-card .n { color: var(--pc-gold); font-weight: 700; }
+body.podcast :focus-visible { outline-color: var(--pc-gold); }
