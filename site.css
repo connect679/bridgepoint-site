@@ -442,3 +442,6 @@ main > nav.beige, .country .country-nav { z-index: 100; position: relative; }
 /* Main menu: a full row of links on wide screens, the Menu button on narrow ones (no script needed) */
 @media (min-width: 1061px) { .site-head .menu { display: none; } }
 @media (max-width: 1060px) { .site-head .nav-wide { display: none; } }
+
+/* Photos that move: a short silent looping clip in place of a still */
+.photo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 2px; background: #12342a; }

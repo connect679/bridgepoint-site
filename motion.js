@@ -279,3 +279,9 @@
     }, { threshold: 0.15 }).observe(box);
   });
 })();
+
+/* Moving photos: hold still for visitors who ask their device for reduced motion */
+(() => {
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll(".photo-video video").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
+})();
